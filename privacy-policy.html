@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — SharedStake</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <a class="brand" href="/">SharedStake</a>
+  </header>
+  <main>
+    <h1>SharedStake Privacy Policy</h1>
+
+    <div class="notice">
+      <strong>Draft — not yet legally reviewed.</strong> This page is a development-stage
+      draft and has not been reviewed by an attorney. It is not yet legally sufficient and
+      should not be relied upon as final.
+    </div>
+
+    <p><em>Last updated: [date pending legal review]</em></p>
+
+    <h2>1. Who we are</h2>
+    <p>
+      SharedStake ("SharedStake," "we," "us," or "our") is a mobile application that helps
+      groups of people (roommates, partners, co-habitants, and similar shared living or
+      shared-property arrangements) track joint ownership of physical items, record
+      agreements about that ownership, and maintain a documented history that can be
+      referenced if a disagreement needs to be resolved — including, in some cases, by a
+      third-party arbitrator or mediator outside the app.
+    </p>
+    <p>Contact: <a href="mailto:privacy@sharedstake.app">privacy@sharedstake.app</a> (placeholder, pending launch)</p>
+
+    <h2>2. Data we collect</h2>
+    <table>
+      <thead><tr><th>Category</th><th>Examples</th><th>Why we collect it</th></tr></thead>
+      <tbody>
+        <tr><td>Account data</td><td>Email address, display name, profile photo</td><td>Authentication, identifying you to other members</td></tr>
+        <tr><td>Relationship &amp; item data</td><td>Relationship name/type, item names, categories, declared values, ownership splits, item photos</td><td>Core function — tracking who owns what</td></tr>
+        <tr><td>Agreement &amp; dispute data</td><td>Agreement/dispute decisions, dispute notes, departure declarations, vote records</td><td>Recording how ownership decisions were made</td></tr>
+        <tr><td>Audit log</td><td>Append-only record of actions taken in a relationship</td><td>Accurate history for members and arbitration/PDF export</td></tr>
+        <tr><td>Invitations</td><td>Invitee email, invitation status</td><td>Adding members to a relationship</td></tr>
+        <tr><td>Push token</td><td>Device push token</td><td>Delivering notifications</td></tr>
+        <tr><td>Diagnostic data</td><td>Crash reports, stack traces, device/OS version</td><td>Identifying and fixing bugs</td></tr>
+        <tr><td>Subscription status</td><td>Active/expired, expiration date</td><td>Enforcing free-tier vs. premium limits</td></tr>
+      </tbody>
+    </table>
+    <p>
+      <strong>We do not collect or store full payment card numbers.</strong> Purchases are
+      processed entirely by Apple's App Store or Google Play Billing; we only receive
+      confirmation that a purchase was made and its expiration date.
+    </p>
+
+    <h2>3. How we use your data</h2>
+    <p>We use the data above only to provide core app functionality, authenticate and secure your account, send relevant notifications, generate PDF exports on request, diagnose bugs, enforce free-tier/premium limits, and comply with legal obligations.</p>
+    <p><strong>We do not sell your personal data.</strong> <strong>We do not use your data for advertising</strong>, and we do not share it with advertisers or data brokers.</p>
+
+    <h2>4. Third-party service providers</h2>
+    <ul>
+      <li><strong>Supabase</strong> — database, authentication, file storage (item photos served via private signed URLs, never public links)</li>
+      <li><strong>Sentry</strong> — crash reports and error diagnostics only; never sees relationship, item, or financial data</li>
+      <li><strong>RevenueCat, Apple App Store, Google Play Billing</strong> — subscription processing; we never see payment card details</li>
+      <li><strong>Transactional email provider</strong> (selected during development) — sends invitation emails</li>
+      <li><strong>APNs / FCM</strong> — deliver push notifications</li>
+    </ul>
+
+    <h2>5. Data shared with other members of your relationship</h2>
+    <p>
+      Other members of a relationship you join can see your display name and avatar (never
+      your raw email — only display names are shown in the UI), items you've added and your
+      ownership splits, your agreement/dispute decisions, and your membership history. This
+      sharing is the core function of the app and cannot be disabled while you remain a
+      member of a relationship.
+    </p>
+
+    <h2>6. Data retention</h2>
+    <p>
+      Audit log entries are retained indefinitely and are append-only, because they exist
+      specifically to provide a reliable historical record for arbitration/dispute-resolution
+      purposes. Account data is retained while your account is active (full deletion policy
+      pending legal review).
+    </p>
+
+    <h2>7. Your rights</h2>
+    <p>
+      Depending on your location, you may have rights to access, correct, export, or delete
+      your personal data. To exercise these rights, contact us at
+      <a href="mailto:privacy@sharedstake.app">privacy@sharedstake.app</a>.
+      Because audit log entries document agreements between multiple people, full deletion
+      may not be possible without affecting the historical record relied upon by other
+      members — this is being reviewed by counsel.
+    </p>
+
+    <h2>8. Children's privacy</h2>
+    <p>SharedStake is not directed at children under 13 and we do not knowingly collect their data.</p>
+
+    <h2>9. Security</h2>
+    <p>
+      We use encryption in transit, row-level access controls restricting data to relationship
+      members, and private signed URLs for photos. No system is perfectly secure.
+    </p>
+
+    <h2>10. Changes to this policy</h2>
+    <p>We may update this policy from time to time. Material changes will be communicated in-app or by email.</p>
+
+    <h2>11. Contact</h2>
+    <p><a href="mailto:privacy@sharedstake.app">privacy@sharedstake.app</a></p>
+  </main>
+  <footer>
+    <p><a href="/">Home</a> · <a href="terms.html">Terms of Service</a></p>
+  </footer>
+</body>
+</html>
